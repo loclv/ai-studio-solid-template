@@ -14,9 +14,9 @@ export default defineConfig({
     meta: {
       viewport: 'width=device-width, initial-scale=1, viewport-fit=cover',
       'theme-color': '#020917',
-      'apple-mobile-web-app-capable': 'yes',
-      'apple-mobile-web-app-status-bar-style': 'black-translucent',
-      'apple-mobile-web-app-title': 'Solid App',
+      'mobile-web-app-capable': 'yes',
+      'mobile-web-app-status-bar-style': 'black-translucent',
+      'mobile-web-app-title': 'Solid App',
     },
     tags: [
       { tag: 'link', attrs: { rel: 'manifest', href: '/manifest.webmanifest' } },
