@@ -1,0 +1,11 @@
+[install]
+# Delay newly published packages (e.g., 3 days in seconds) as a supply-chain buffer
+minimumReleaseAge = 259200
+
+[run]
+# Use Bun's runtime/shell for scripts unless a tool requires Node
+bun = true
+shell = "bun"
+
+[lint]
+ignorePatterns = ["dist/"]
